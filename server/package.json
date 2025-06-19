@@ -14,10 +14,10 @@
     "build"
   ],
   "scripts": {
-    "build": "node scripts/build-prod.js",
-    "start": "node build/index.js",
-    "dev": "NODE_ENV=development tsx watch --clear-screen=false src/index.ts",
-    "dev:windows": "NODE_ENV=development tsx watch --clear-screen=false src/index.ts < NUL"
+    "build": "node init && node scripts/build-prod.js",
+    "start": "node init && node build/index.js",
+    "dev": "node init && NODE_ENV=development tsx watch --clear-screen=false src/index.ts",
+    "dev:windows": "node init && NODE_ENV=development tsx watch --clear-screen=false src/index.ts < NUL"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",

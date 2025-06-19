@@ -1,5 +1,4 @@
 .DS_Store
-.vscode
 .idea
 node_modules/
 *-workspace/
@@ -9,3 +8,4 @@ client/tsconfig.app.tsbuildinfo
 client/tsconfig.node.tsbuildinfo
 cli/build
 test-output
+config.bat
