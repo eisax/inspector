@@ -1,6 +1,6 @@
 {
   "name": "@modelcontextprotocol/inspector-client",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "description": "Client-side application for the Model Context Protocol inspector",
   "license": "MIT",
   "author": "Anthropic, PBC (https://anthropic.com)",
@@ -15,8 +15,8 @@
     "dist"
   ],
   "scripts": {
-    "dev": "vite --port 6274",
-    "build": "tsc -b && vite build",
+    "dev": "node init && vite --port 6274",
+    "build": "node init && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview --port 6274",
     "test": "jest --config jest.config.cjs",

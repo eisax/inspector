@@ -1,6 +1,6 @@
 {
   "name": "@modelcontextprotocol/inspector-cli",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "description": "CLI for the Model Context Protocol inspector",
   "license": "MIT",
   "author": "Anthropic, PBC (https://anthropic.com)",
@@ -15,7 +15,7 @@
     "build"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "postbuild": "node scripts/make-executable.js",
     "test": "node scripts/cli-tests.js"
   },
