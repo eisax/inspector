@@ -15,7 +15,7 @@
     "build"
   ],
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "postbuild": "node scripts/make-executable.js",
     "test": "node scripts/cli-tests.js"
   },
